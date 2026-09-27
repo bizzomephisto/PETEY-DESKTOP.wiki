@@ -1,8 +1,24 @@
 # API Keys and Providers
 
-An API key connects PETEY to your account with a provider. You need keys only for
-the services you use. Save keys under **Settings → Models & API keys → API keys**.
-Keep them out of chat messages, screenshots, issue reports, and source control.
+PETEY is local-first and does not require a cloud account when you use a local chat
+server, local embeddings, local keyword memory search, and Local Whisper. An API key
+connects only the hosted services you choose. Save keys under **Settings → Models &
+API keys → Optional hosted-service keys**. Keep them out of chat messages,
+screenshots, issue reports, and source control.
+
+## Local models
+
+PETEY supports OpenAI-compatible local servers such as LM Studio and Ollama.
+
+1. Start the local server and load a model.
+2. Choose **Local** under **Chat & vision**.
+3. Enter the server URL. PETEY includes common LM Studio and Ollama presets.
+4. Load or enter a model, save the provider, and test the connection.
+
+Local chat, prompt enhancement, and image inspection use that endpoint. Image
+attachments require a vision-capable local model. A local embedding endpoint can be
+configured separately for memory search, and Local Whisper can handle microphone
+transcription. Spoken replies currently use deAPI, Gemini, or OpenAI and can remain disabled.
 
 ## Google Gemini
 
@@ -12,9 +28,8 @@ embeddings.
 - [Create or view a Gemini API key](https://aistudio.google.com/apikey)
 - [Official Gemini API-key guide](https://ai.google.dev/gemini-api/docs/api-key)
 
-When Gemini is the chat provider, image attachments follow the selected Gemini
-chat model. OpenAI and local chat still use the configured Gemini model to describe
-image attachments.
+When Gemini is the chat provider, image attachments follow the selected Gemini chat
+model. Local and OpenAI chat use their own selected models for image attachments.
 
 ## OpenAI
 
@@ -35,19 +50,6 @@ deAPI powers PETEY's media generation and its default microphone transcription.
 
 In the deAPI dashboard, open **Settings → API Keys** and create a secret key. Media
 jobs consume account credits; PETEY shows the balance and estimates supported jobs.
-
-## Local models
-
-PETEY supports OpenAI-compatible local servers such as LM Studio and Ollama.
-
-1. Start the local server and load a model.
-2. Choose **Local** under **Chat & vision**.
-3. Enter the server URL. PETEY includes common LM Studio and Ollama presets.
-4. Load or enter a model, save the provider, and test the connection.
-
-Local chat keeps that model request on the configured endpoint. Image inspection
-still needs Gemini. A local embedding endpoint can be configured separately for
-memory search.
 
 ## Environment variables
 
