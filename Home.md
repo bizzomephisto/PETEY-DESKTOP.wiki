@@ -27,6 +27,16 @@ local memory, voice, media creation, and optional integrations.
 - Connect an official Discord bot for bounded room conversation and media commands.
 - Install trusted local add-ons separately from the PETEY source release.
 
+## Addons
+
+Discord and Tasks are built in. Optional addons on GitHub include
+[Home Assistant](https://github.com/bizzomephisto/PETEY-HOME-ASSISTANT),
+[Spotify](https://github.com/bizzomephisto/PETEY-SPOTIFY),
+[OpenCode](https://github.com/bizzomephisto/PETEY-OPENCODE),
+[Google Sheets Scorecards](https://github.com/bizzomephisto/PETEY-GOOGLE-SHEETS),
+and [Quick Actions](https://github.com/bizzomephisto/PETEY-QUICK-ACTIONS).
+See [Discord and Addons](Discord-and-Add-ons) for the full catalog and local addons.
+
 ## Guides
 
 - [Installation](Installation)
@@ -42,7 +52,7 @@ local memory, voice, media creation, and optional integrations.
 - [Troubleshooting](Troubleshooting)
 - [Development](Development)
 
-PETEY's current version is **v0.19.3**. The earlier opt-in experimental preview,
+PETEY's current version is **v0.21.0**. The earlier opt-in experimental preview,
 **v0.19.0-experimental.1**, remains available. See the
 [repository](https://github.com/bizzomephisto/PETEY-DESKTOP) for source code and
 the latest changes.
