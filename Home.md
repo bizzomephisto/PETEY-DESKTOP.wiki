@@ -52,7 +52,7 @@ See [Discord and Addons](Discord-and-Add-ons) for the full catalog and local add
 - [Troubleshooting](Troubleshooting)
 - [Development](Development)
 
-PETEY's current version is **v0.21.1**. The earlier opt-in experimental preview,
+PETEY's current version is **v0.21.2**. The earlier opt-in experimental preview,
 **v0.19.0-experimental.1**, remains available. See the
 [repository](https://github.com/bizzomephisto/PETEY-DESKTOP) for source code and
 the latest changes.
